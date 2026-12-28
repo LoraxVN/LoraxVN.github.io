@@ -19,18 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playpen+Sans:wght@600;700&display=swap" rel="stylesheet">
 
-  <!-- Stylesheets chia theo tầng và khu vực -->
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/sections/hero.css">
-  <link rel="stylesheet" href="css/sections/about.css">
-  <link rel="stylesheet" href="css/sections/skills.css">
-  <link rel="stylesheet" href="css/sections/projects.css">
-  <link rel="stylesheet" href="css/sections/journey.css">
-  <link rel="stylesheet" href="css/sections/contact.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a href="#main-content" class="skip-link visually-hidden">Chuyển đến nội dung chính</a>
@@ -55,15 +44,15 @@
         <a href="assets/cv/TruongChiTam-CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Tải CV</a>
 
         <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Chuyển đổi giao diện sáng tối">
-          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="theme-toggle__icon--sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
-          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="theme-toggle__icon--moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
-          <span class="visually-hidden theme-toggle__text theme-toggle__text--to-dark">Chuyển sang giao diện tối</span>
-          <span class="visually-hidden theme-toggle__text theme-toggle__text--to-light">Chuyển sang giao diện sáng</span>
+          <span class="visually-hidden theme-toggle__text--to-dark">Chuyển sang giao diện tối</span>
+          <span class="visually-hidden theme-toggle__text--to-light">Chuyển sang giao diện sáng</span>
         </button>
 
         <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Mở menu điều hướng">
@@ -342,10 +331,11 @@
                 Thiết kế hạ tầng mạng phân cấp Gigabit, Wi-Fi 6 và hệ thống 8 camera IP cùng đầu ghi NVR cho khu nhà trọ 3 tầng, đảm bảo đường truyền ổn định và tách biệt luồng dữ liệu.
               </p>
               <ul class="project-card__tech" aria-label="Công nghệ sử dụng">
-                <li>MikroTik RB750Gr3</li>
-                <li>TP-Link TL-SG116E</li>
-                <li>VLAN / PoE+</li>
-                <li>draw.io / Visio</li>
+                <li>Cisco</li>
+                <li>Wi-Fi 6</li>
+                <li>VLAN</li>
+                <li>Visio</li>
+                <li>Draw.io</li>
               </ul>
               <p class="project-card__role">
                 <strong>Vai trò:</strong> Cá nhân — dựng sơ đồ tổng quan, sơ đồ tầng, chọn thiết bị và viết báo cáo (10/10 môn Mạng máy tính).
@@ -377,10 +367,9 @@
                 Trang portfolio một trang giới thiệu bản thân, năng lực và dự án bằng HTML5, CSS3 và JavaScript thuần theo chủ đề sổ tay thí nghiệm Vật lý.
               </p>
               <ul class="project-card__tech" aria-label="Công nghệ sử dụng">
-                <li>HTML5</li>
-                <li>CSS3 (Grid / Flex)</li>
-                <li>JavaScript thuần</li>
-                <li>Native Dialog</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
               </ul>
               <p class="project-card__role">
                 <strong>Vai trò:</strong> Cá nhân — thiết kế ý tưởng, cấu trúc ngữ nghĩa, chia module JS/CSS và kiểm thử đáp ứng.
@@ -573,7 +562,7 @@
           <li><a href="tel:0365556781" class="mono">0365 556 781</a></li>
         </ul>
 
-        <button type="button" class="btn btn--outline btn--sm back-to-top" id="back-to-top">Về đầu trang ↑</button>
+        <button type="button" class="btn btn--outline btn--sm" id="back-to-top">Về đầu trang ↑</button>
       </div>
     </div>
   </footer>

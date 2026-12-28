@@ -24,7 +24,7 @@ window.PORTFOLIO_PROJECTS = [
       'Phải cân đối giữa hiệu năng, khả năng tách luồng dữ liệu camera/người dùng và chi phí đầu tư (báo cáo chỉ ra chi phí cao hơn khoảng 3,5 lần so với thiết bị dân dụng). Giải pháp là tách vật lý bằng các Switch nhánh và ghi rõ yêu cầu kỹ thuật vận hành cùng hướng nâng cấp mở rộng (đường truyền dự phòng, lưu trữ Cloud/NAS).',
     outcome:
       'Đạt điểm 10/10 môn Mạng máy tính. Nắm chắc quy trình thiết kế và triển khai hệ thống mạng thực tế, cách chia nhánh/VLAN, PoE và sử dụng draw.io hiệu quả.',
-    tech: ['MikroTik RB750Gr3', 'TP-Link TL-SG116E', 'TP-Link LS110P', 'TP-Link TL-SG1005P', 'NVR VIGI NVR1008H', '8 Camera IP', 'Wi-Fi 6 / CAT6', 'VLAN / Port Isolation', 'draw.io & Visio'],
+    tech: ['Cisco', 'Wi-Fi 6', 'VLAN', 'Visio', 'Draw.io'],
     link: 'assets/project/network/MMT-TCT.docx',
     linkLabel: 'Mở báo cáo (.docx)'
   },
@@ -49,7 +49,7 @@ window.PORTFOLIO_PROJECTS = [
       'Quỹ thời gian gấp và yêu cầu phải giải thích được toàn bộ mã nguồn. Cách xử lý là chia mỗi chức năng thành một file JS thường riêng biệt (nạp qua script defer, không dùng ES module) kèm chú thích tiếng Việt ngắn gọn.',
     outcome:
       'Hiểu rõ cách tổ chức dự án web thuần, áp dụng ngữ nghĩa HTML5 chuẩn (dialog, landmarks, biểu mẫu tiếp cận) và quy trình kiểm thử giao diện đa màn hình.',
-    tech: ['HTML5 ngữ nghĩa', 'CSS3 (Grid / Flexbox)', 'CSS Custom Properties', 'JavaScript thuần', 'Native <dialog>', 'localStorage'],
+    tech: ['HTML', 'CSS', 'JavaScript'],
     link: 'https://github.com/LoraxVN/LoraxVN.github.io',
     linkLabel: 'Xem mã nguồn trên GitHub'
   }
