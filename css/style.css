@@ -9,6 +9,7 @@
   --bg-page: light-dark(#fbf8f1, #101514);
   --bg-surface: light-dark(#ffffff, #171f1d);
   --bg-muted: light-dark(#f1eadc, #1d2724);
+  --grid-line: light-dark(rgba(138, 124, 102, 0.16), rgba(61, 220, 151, 0.08));
   --text-primary: light-dark(#1f1d1a, #eef5f2);
   --text-secondary: light-dark(#524d45, #a6b7b0);
   --border-color: light-dark(#d7cebe, #2a3733);
@@ -31,6 +32,7 @@
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
+  --grid-size: 28px;
   --transition-fast: 0.2s ease;
 
   accent-color: var(--accent);
@@ -63,6 +65,10 @@ body {
   line-height: 1.65;
   color: var(--text-primary);
   background-color: var(--bg-page);
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
@@ -425,6 +431,7 @@ textarea {
 }
 
 @media (prefers-color-scheme: dark) {
+
   :root:has(> head > meta[name="color-scheme"][content="light dark"]) .theme-toggle__icon--sun,
   :root:has(> head > meta[name="color-scheme"][content="light dark"]) .theme-toggle__text--to-light {
     display: block;
@@ -596,11 +603,9 @@ textarea {
   width: min(100%, 22rem);
   margin-bottom: 1.15rem;
   border-top: 2px solid var(--accent-bright);
-  background-image: repeating-linear-gradient(
-    to right,
-    var(--accent-bright) 0 1.5px,
-    transparent 1.5px 18px
-  );
+  background-image: repeating-linear-gradient(to right,
+      var(--accent-bright) 0 1.5px,
+      transparent 1.5px 18px);
   opacity: 0.85;
 }
 
@@ -662,6 +667,7 @@ textarea {
 .about__text {
   color: var(--text-primary);
   margin-bottom: 1.5rem;
+  text-align: justify;
 }
 
 .about__goals {
@@ -808,11 +814,9 @@ textarea {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: repeating-linear-gradient(
-    to right,
-    transparent 0 calc(20% - 1.5px),
-    var(--bg-surface) calc(20% - 1.5px) 20%
-  );
+  background-image: repeating-linear-gradient(to right,
+      transparent 0 calc(20% - 1.5px),
+      var(--bg-surface) calc(20% - 1.5px) 20%);
   pointer-events: none;
 }
 
