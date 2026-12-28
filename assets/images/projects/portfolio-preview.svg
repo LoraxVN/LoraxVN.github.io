@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Minh họa giao diện Portfolio Phòng Thí Nghiệm">
+  <defs>
+    <pattern id="labGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d8d1c5" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="#f7f3eb"/>
+  <rect width="800" height="450" fill="url(#labGrid)"/>
+  <!-- Khung trình duyệt tối giản -->
+  <rect x="70" y="48" width="660" height="354" rx="12" fill="#fffdf8" stroke="#22201d" stroke-width="2.5"/>
+  <line x1="70" y1="92" x2="730" y2="92" stroke="#22201d" stroke-width="2"/>
+  <circle cx="100" cy="70" r="6" fill="#e4572e"/>
+  <circle cx="122" cy="70" r="6" fill="#d8a31a"/>
+  <circle cx="144" cy="70" r="6" fill="#2e9d63"/>
+  <rect x="180" y="59" width="220" height="22" rx="4" fill="#f1ebe0" stroke="#c8bfb0" stroke-width="1"/>
+  <text x="192" y="74" font-family="monospace" font-size="11" fill="#575148">portfolio / index.html</text>
+  <!-- Nội dung mô phỏng Hero -->
+  <rect x="108" y="132" width="110" height="10" rx="2" fill="#e4572e"/>
+  <text x="108" y="190" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="42" fill="#22201d">Trương Chí Tâm</text>
+  <!-- Vạch đo dưới tên -->
+  <line x1="108" y1="208" x2="420" y2="208" stroke="#e4572e" stroke-width="2.5"/>
+  <line x1="108" y1="202" x2="108" y2="214" stroke="#e4572e" stroke-width="2"/>
+  <line x1="186" y1="204" x2="186" y2="212" stroke="#e4572e" stroke-width="1.5"/>
+  <line x1="264" y1="202" x2="264" y2="214" stroke="#e4572e" stroke-width="2"/>
+  <line x1="342" y1="204" x2="342" y2="212" stroke="#e4572e" stroke-width="1.5"/>
+  <line x1="420" y1="202" x2="420" y2="214" stroke="#e4572e" stroke-width="2"/>
+  <rect x="108" y="232" width="290" height="12" rx="3" fill="#cfc7b9"/>
+  <rect x="108" y="254" width="240" height="12" rx="3" fill="#dfd8cb"/>
+  <rect x="108" y="294" width="116" height="36" rx="6" fill="#e4572e"/>
+  <rect x="238" y="294" width="104" height="36" rx="6" fill="none" stroke="#22201d" stroke-width="2"/>
+  <!-- Khung ảnh bên phải -->
+  <rect x="498" y="132" width="192" height="230" rx="8" fill="#efe9dc" stroke="#22201d" stroke-width="2"/>
+  <circle cx="594" cy="212" r="36" fill="#dfd7c8" stroke="#22201d" stroke-width="2"/>
+  <path d="M538 320 C538 278, 650 278, 650 320" fill="#dfd7c8" stroke="#22201d" stroke-width="2"/>
+  <text x="530" y="348" font-family="monospace" font-size="11" fill="#575148">HTML5 · CSS3 · JS</text>
+  <!-- Thanh đo phía dưới -->
+  <rect x="108" y="354" width="320" height="12" rx="3" fill="#e7e0d2" stroke="#22201d" stroke-width="1.2"/>
+  <rect x="108" y="354" width="224" height="12" rx="3" fill="#3ddc97"/>
+  <text x="108" y="384" font-family="monospace" font-size="11" fill="#575148">v1.0 — Physics Lab Theme (Light / Dark)</text>
+</svg>
