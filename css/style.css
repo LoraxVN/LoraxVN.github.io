@@ -795,7 +795,9 @@ textarea {
   margin-bottom: 0.45rem;
 }
 
-.skill-meter__fill {
+.skill-meter::before {
+  content: "";
+  display: block;
   height: 100%;
   width: var(--level, 0%);
   background-color: var(--accent-bright);

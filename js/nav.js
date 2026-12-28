@@ -2,9 +2,9 @@
  * nav.js — Menu thu gọn trên điện thoại và đánh dấu mục đang xem khi cuộn.
  */
 function initNav() {
-  const header = document.getElementById('site-header');
-  const nav = document.getElementById('site-nav');
   const toggleBtn = document.getElementById('nav-toggle');
+  const nav = document.querySelector('.site-nav');
+  const header = toggleBtn ? toggleBtn.closest('header') : null;
   const navLinks = document.querySelectorAll('.nav-link');
   if (!nav || !toggleBtn) return;
 
