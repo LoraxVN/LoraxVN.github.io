@@ -52,5 +52,30 @@ window.PORTFOLIO_PROJECTS = [
     tech: ['HTML', 'CSS', 'JavaScript'],
     link: 'https://github.com/LoraxVN/LoraxVN.github.io',
     linkLabel: 'Xem mã nguồn trên GitHub'
+  },
+  {
+    id: 'css-bt7',
+    category: 'website',
+    categoryLabel: 'Website',
+    title: 'Trang danh sách sản phẩm Responsive — Lẩu Gà Bác Tâm',
+    origin: 'Bài tập thực hành CSS (BT7) — Học phần Thiết kế Web · Hoàn thiện 100%',
+    problem:
+      'Xây dựng trang web hiển thị lưới 6 thẻ sản phẩm (vật phẩm game) hoàn toàn bằng HTML5 ngữ nghĩa và CSS3 thuần, đáp ứng 3 ngưỡng màn hình (<600px, 600px–1024px, >=1024px), hiển thị đúng 2 dòng mô tả ban đầu và không phát sinh thanh cuộn ngang.',
+    features: [
+      'Cấu trúc HTML5 ngữ nghĩa tối ưu (header, nav, main, section, article, figure), hạn chế lạm dụng class không cần thiết.',
+      'Thanh đầu trang dùng Flexbox bố trí logo và menu điều hướng linh hoạt, tự xuống dòng khi hẹp.',
+      'Lưới sản phẩm dùng CSS Grid tự đổi số cột theo màn hình (3 cột trên máy tính, 2 cột trên máy tính bảng, 1 cột trên điện thoại) cùng cỡ chữ tiêu đề/nội dung linh hoạt.',
+      'Ảnh sản phẩm co giãn đúng tỷ lệ gốc, không bị cắt méo hay tràn khung.',
+      'Hiệu ứng hover mượt (300ms ease-out): nâng thẻ lên 5px, phóng to ảnh 1.3x, đổi viền đỏ kèm bóng đổ và mở rộng hiển thị đầy đủ phần mô tả.'
+    ],
+    contribution:
+      'Thực hiện cá nhân toàn bộ: lên bố cục HTML5, viết stylesheet CSS3 thuần kèm chú thích tiếng Việt, chuẩn bị hình ảnh sản phẩm và kiểm thử hiển thị trên các breakpoint quy định.',
+    challenges:
+      'Cần cắt đoạn mô tả đúng 2 dòng ổn định trên nhiều trình duyệt nhưng vẫn mở rộng toàn bộ nội dung khi rê chuột mà không làm giật bố cục lưới. Giải pháp là giới hạn max-height: 3em (theo line-height: 1.5) kết hợp pseudo-element ::after giữ chỗ khi phần mô tả chuyển sang position: absolute lúc hover.',
+    outcome:
+      'Nắm vững cách kết hợp Flexbox và CSS Grid trong bố cục đáp ứng, xử lý tỷ lệ hình ảnh, media queries đa ngưỡng và chuyển động CSS mượt mà.',
+    tech: ['HTML5', 'CSS3', 'Flexbox', 'CSS Grid', 'Responsive'],
+    link: 'assets/project/css-bt7/index.html',
+    linkLabel: 'Mở trang demo'
   }
 ];
